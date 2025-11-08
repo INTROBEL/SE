@@ -1,0 +1,232 @@
+[
+  {
+    "department": "DTC HQ",
+    "name": "Dy. CGM (Tr.) PIO HQ Sc. House",
+    "address": "DTC Office, Scindia House, Connaught Place, New Delhi-1"
+  },
+  {
+    "department": "Traffic Department, Scindia House.",
+    "name": "Dy. CGM (Tr)",
+    "address": "DTC Office, Scindia House, Connaught Place, New Delhi-1"
+  },
+  {
+    "department": "MS-I, BBM Complex.",
+    "name": "Dy. CGM (MS-I & II)",
+    "address": "DTC BBM Complex, New Delhi."
+  },
+  {
+    "department": "DTC East Region",
+    "name": "Regional Manager (East)",
+    "address": "DTC, Nand Nagri Depot."
+  },
+  {
+    "department": "DTC West Region",
+    "name": "Regional Manager (West)",
+    "address": "DTC, Maya Puri Depot, New Delhi."
+  },
+  {
+    "department": "DTC North Region",
+    "name": "Regional Manager (North)",
+    "address": "DTC, Wazirpur, New Delhi."
+  },
+  {
+    "department": "DTC, South Region.",
+    "name": "Regional Manager (South)",
+    "address": "DTC, Vasant Vihar Depot., New Delhi."
+  },
+  {
+    "department": "Depot Manager, G.T. Karnal Road",
+    "name": "Depot Manager",
+    "address": "G.T. Karnal Road, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Bawana",
+    "name": "Depot Manager",
+    "address": "DTC, Bawana, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Dichaon Kalan Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Dichaon Kalan Depot, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Nangloi Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Nangloi Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Hari Nagar Depot-I",
+    "name": "Depot Manager",
+    "address": "DTC, Hari Nagar Depot-I, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Hari Nagar Depot-II",
+    "name": "Depot Manager",
+    "address": "DTC, Hari Nagar Depot-II, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Hari Nagar Depot-III",
+    "name": "Depot Manager",
+    "address": "DTC, Hari Nagar Depot-III, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Keshavpur Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Keshavpur Depot, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Mayapuri Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Mayapuri Depot, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Naraina Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Naraina Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Kalkaji Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Kalkaji Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Sriniwaspuri Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Sriniwaspuri Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Sarojini Nagar",
+    "name": "Depot Manager",
+    "address": "DTC, Sarojini Nagar, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Sukhdev Vihar",
+    "name": "Depot Manager",
+    "address": "DTC, Sukhdev Vihar, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Vasant Vihar Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Vasant Vihar Depot, New Delhi"
+  },
+  {
+    "department": "Depot Manager, BBM Depot",
+    "name": "Depot Manager",
+    "address": "DTC, BBM Depot, BBM Marg, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Rohini Depot-I",
+    "name": "Depot Manager",
+    "address": "DTC, Rohini Depot-I, Rohini, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Rohini Depot-II",
+    "name": "Depot Manager",
+    "address": "DTC, Rohini Depot-II, Rohini, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Rohini Depot-III",
+    "name": "Depot Manager",
+    "address": "DTC, Rohini Depot-III, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Subhash Place Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Subhash Place Depot, Wazirpur, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Wazirpur Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Wazirpur Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, I.P. Depot",
+    "name": "Depot Manager",
+    "address": "DTC, I.P. Depot, I.P. Estate, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Hasanpur Depot",
+    "name": "Depot Manager",
+    "address": "DTC Hasanpur Depot, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Noida Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Noida Depot, Noida, Ghaziabad"
+  },
+  {
+    "department": "Depot Manager, Nand Nagri Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Nand Nagri Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Ghazipur Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Ghazipur Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Ambedkar Nagar Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Ambedkar Nagar Depot, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Peenagri Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Peenagri Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Shadipur",
+    "name": "Depot Manager",
+    "address": "DTC, Shadipur, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Mundela Kalan Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Mundela Kalan Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, East Vinod Nagar Depot",
+    "name": "Depot Manager",
+    "address": "DTC, East Vinod Nagar Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Rajghat-I & II Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Rajghat-I & II Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Tehkhand Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Tehkhand Depot, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Kanjhawala Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Kanjhawala Depot, New Delhi"
+  },
+  {
+    "department": "Depot Manager, Ghumanhera Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Ghumanhera Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Dwarka Sector-8 Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Dwarka Sector-8Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Dwarka Sector-2 Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Dwarka Sector-2 Depot,New Delhi."
+  },
+  {
+    "department": "Depot Manager, Rohini-4 Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Rohini-4 Depot, New Delhi."
+  },
+  {
+    "department": "Depot Manager, Narela Depot",
+    "name": "Depot Manager",
+    "address": "DTC, Narela Depot, New Delhi"
+  }
+]
